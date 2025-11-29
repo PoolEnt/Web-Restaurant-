@@ -1,0 +1,176 @@
+body{
+    background-color: #efdfbb;
+}
+
+header{
+    background-color: #722f37;
+    color: black;
+    font-family: 'Times New Roman', Times, serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header a{
+    margin-inline: 170px;  
+}
+
+
+
+#navbarNav{
+    justify-content: center;
+    background-color: #efdfbb
+}
+
+
+
+#carta{
+    margin-top: 30px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+#carta h2{
+    font-size: 500%;
+}
+ #carta p{
+    text-align: center
+ }
+
+#bnt{
+    background-color: #efdfbb;
+    border-style: ridge;
+    border-width: 5px;
+    border-color: #722f37;
+}
+
+.accordion-body{
+    background-color: #722f37;
+    color: black
+}
+
+.accordion-body p{
+    text-align: center;
+    font-weight: bold;
+}
+
+#sandwiches{
+    margin-top: 150px;
+    margin-bottom: 150px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+#sandwiches img{
+    border-radius: 200px;
+}
+
+
+
+#platos{
+    margin-bottom: 150px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+#platos img{
+    border-radius: 100px;
+}
+
+
+
+#bebestibles{
+    font-family: 'Times New Roman', Times, serif;
+    margin-bottom: 150px;
+}
+
+#postres{
+    margin-bottom: 150px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+
+
+#separacion{
+    background-color: #722f37;
+    border-radius: 20px;
+    text-align: center;
+}
+
+#nuesta-historia{
+    margin-top: 150px;
+    margin-bottom: 150px;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+
+#fotohistoria{
+    border-radius: 20px;
+}
+
+
+.card{
+    background-color: #722f37;
+    color: black;
+    border-bottom-left-radius: 30px;
+    border-color: #722f37;
+    border-width: 3px
+}
+
+
+#sucursales{
+    margin-top: 150px;
+    margin-bottom: 150px;
+}
+
+#sucursales h2{
+    font-family: 'Times New Roman', Times, serif;
+}
+
+#sucursales h3{
+    font-family: 'Times New Roman', Times, serif;
+}
+
+#sucursales p{
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    margin-bottom:150px;
+}
+
+#sucursales img{
+    border-radius: 20px;
+    width: 40%;
+}
+
+#formulario-contacto{
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    color: black;
+    max-width: 400px;
+    margin: 20px auto;
+    background-color:  #722f37;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+#formulario-contacto h1{
+    text-decoration: underline;
+}
+
+label{
+    display: block;
+    margin-bottom: 10px;
+}
+
+footer{
+    background-color: #722f37;
+    text-align: center;
+    color: black;
+    padding: 10px
+}
+
+.redes-sociales img{
+    width: 30px;
+    margin: 10px;
+}
+
+
+
+

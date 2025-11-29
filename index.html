@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agustin Fuentealba</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-SgOJa3DmI69IUzQ2PVdRZhwQ+dy64/BUtbMJw1MZ8t5HZApcHrRKUc4W0kG879m7" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.bundle.min.js" integrity="sha384-k6d4wzSIapyDyv1kpU366/PK5hCdSbCRGRCMv+eplOQJWyd1fbcAu9OCUj5zNLiq" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="CSS/estilos.css">
+    <style>
+      header{
+        background-image: url(imagenes/fondo.jpg);
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;;
+      }
+    </style>
+</head>
+<body>
+    <header class="text-center">
+            <div class="container">
+              <h1 class="display-4">Fuente de Soda</h1>
+              <p>━━━━━━ ◦ ❖ ◦ ━━━━━━></p>
+              <h2 class="display-6">Restaurant / Comida al paso</h2>
+              <p>━━━━━━ ◦ ❖ ◦ ━━━━━━></p>
+              <h1 class="display-3">"El Aniquilador del Hambre"</h1>
+              <nav class="navbar navbar-expand-lg bg-body-tertiary">
+                  <div  class="container" id="navbarNav">
+                    <a class="navbar-brand" href="#contacto">Contactanos</a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                      <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                      <ul class="nav justify-content-center">
+                        <li class="nav-item">
+                          <a class="nav-link active" aria-current="page" href="#nuesta-historia">Nuestra Historia</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="nav-link" href="#sucursales">Sucursales</a>
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </nav>
+            </div>  
+    </header>
+
+    <main class="container-fluid">
+        <section id="carta">
+            <h2 class="text-center">Nuestra carta</h2>
+            <p>━━━━━━ ◦ ❖ ◦ ━━━━━━></p>
+            <div id="carouselExampleCaptions" class="carousel slide">
+                <div class="carousel-indicators">
+                  <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                  <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                  <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                  <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="3" aria-label="Slide 4"></button>
+                </div>
+                <div class="carousel-inner">
+                  <div class="carousel-item active">
+                    <img src="imagenes/sandwiches.jpg"  class="d-block w-100" alt="sandwiches">
+                    <div class="carousel-caption d-none d-md-block">
+                      <h2>Sandwiches</h2>
+                      <a class="navbar-brand" href="#sandwiches">Velos Aquí</a>
+                    </div>
+                  </div>
+                  <div class="carousel-item">
+                    <img src="imagenes/platos.jpg" class="d-block w-100" alt="platos">
+                    <div class="carousel-caption d-none d-md-block">
+                      <h2>Platos de Comida</h2>
+                      <a class="navbar-brand" href="#platos">Velos Aquí</a>
+                    </div>
+                  </div>
+                  <div class="carousel-item">
+                    <img src="imagenes/bebestibles.jpg" class="d-block w-100" alt="bebestibles">
+                    <div class="carousel-caption d-none d-md-block">
+                      <h2>Bebestibles</h2>
+                      <a class="navbar-brand" href="#bebestibles">Velos Aquí</a>
+                    </div>
+                  </div>
+                  <div class="carousel-item">
+                    <img src="imagenes/postres.jpg" class="d-block w-100" alt="postres">
+                    <div class="carousel-caption d-none d-md-block">
+                      <h2>Postres</h2>
+                      <a class="navbar-brand" href="#postres">Velos Aquí</a>
+                    </div>
+                  </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+                  <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                  <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+                  <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                  <span class="visually-hidden">Next</span>
+                </button>
+              </div>
+        </section>
+
+        <div class="container-fluid">
+          <section id="sandwiches">
+            <h3 class="text-center">Sandwiches</h3>
+            <div class="accordion accordion-flush" id="AcordeonSandwiches">
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button id="bnt" class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseBarrosLuco" aria-expanded="false" aria-controls="collapseBarrosLuco">
+                    Barros Luco
+                  </button>
+                </h2>
+                <div id="collapseBarrosLuco" class="accordion-collapse collapse" data-bs-parent="#AcordeonSandwiches">
+                  <div class="accordion-body d-flex justify-content-evenly">
+                    <img src="imagenes/barrosluco.jpg" class="img-fluid"  alt="barros"> <br>
+                    <p>
+                      Ingredientes: <br>
+                    360 gramos láminas churrasco <br>
+                    6 láminas queso chanco <br>
+                    mantequilla <br>
+                    Pan marraqueta <br>
+                    Toque aceite <br><br>
+                    PRECIO: $4500
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button id="bnt" class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseChacarero" aria-expanded="false" aria-controls="collapseChacarero">
+                    Chacarero
+                  </button>
+                </h2>
+                <div id="collapseChacarero" class="accordion-collapse collapse" data-bs-parent="#AcordeonSandwiches">
+                  <div class="accordion-body d-flex justify-content-evenly">
+                    <img src="imagenes/chacarero.jpg" class="img-fluid" alt="chacarero"> <br>
+                    <p>
+                      Ingredientes: <br>
+                      Pan Frica <br>
+                      Porotos Verdes <br>
+                      Tomate <br>
+                      Carne <br>
+                      Ají verde <br>
+                      Mayonesa (a gusto) <br><br>
+                      PRECIO: $6500
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button id="bnt" class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseCompleto" aria-expanded="false" aria-controls="collapseCompleto">
+                    Completo Italiano
+                  </button>
+                </h2>
+                <div id="collapseCompleto" class="accordion-collapse collapse" data-bs-parent="#AcordeonSandwiches">
+                  <div class="accordion-body d-flex justify-content-evenly">
+                    <img src="imagenes/completoitaliano.jpg" class="img-fluid" alt="completo"> <br>
+                    <p>
+                      Ingredientes: <br>
+                      Pan Frica <br>
+                      Porotos Verdes <br>
+                      Tomate <br>
+                      Carne <br>
+                      Ají verde <br>
+                      Mayonesa (a gusto) <br><br>
+                      PRECIO: $6500
+                    </p>
+                    
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <section id="platos">
+          <h3 class="text-center">Platos de Comida</h3>
+          <div class="accordion accordion-flush" id="AcordeonPlatos">
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button id="bnt" class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapsePastel" aria-expanded="false" aria-controls="fcollapsePastel">
+                  Pastel de Choclo
+                </button>
+              </h2>
+              <div id="collapsePastel" class="accordion-collapse collapse" data-bs-parent="#AcordeonPlatos">
+                <div class="accordion-body d-flex justify-content-evenly">
+                  <img src="imagenes/pasteldechoclo.jpg" class="img-fluid" alt="pchoclo"> <br>
+                  <p>
+                    Ingredientes: <br>
+                    10 Choclos grandes, rallados o picados y molidos (8 tazas aprox.) <br>
+                    1/2 Lt leche semidescremada <br>
+                    Sal <br>
+                    Pimienta <br>
+                    3 Cucharadas de aceite <br>
+                    3 Cebollas picadas finas <br>
+                    1 Cucharadita ají de color <br>
+                    Orégano <br><br>
+                    PRECIO: $4300
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button id="bnt" class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseCazuela" aria-expanded="false" aria-controls="collapseCazuela">
+                  Cazuela
+                </button>
+              </h2>
+              <div id="collapseCazuela" class="accordion-collapse collapse" data-bs-parent="#AcordeonPlatos">
+                <div class="accordion-body d-flex justify-content-evenly">
+                  <img src="imagenes/cazueladevacuno.jpg" class="img-fluid" alt="cazuela"> <br>
+                 <p>
+                  Ingredientes: <br>
+                  1 kilo de aletillas de vacuno <br>
+                  3 dientes de ajo <br>
+                  1 pimentón rojo <br>
+                  1 zanahoria <br>
+                  3 hojas de apio <br>
+                  100 gramos de porotos verdes <br>
+                  5 papas <br><br>
+                  PRECIO: $3500
+                </div>
+                 </p>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button id="bnt" class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseValdiviano" aria-expanded="false" aria-controls="collapseValdiviano">
+                  Valdiviano
+                </button>
+              </h2>
+              <div id="collapseValdiviano" class="accordion-collapse collapse" data-bs-parent="#AcordeonPlatos">
+                <div class="accordion-body d-flex justify-content-evenly">
+                  <img src="imagenes/Valdiviano.jpg" alt="valdi"> <br>
+                 <p>
+                  Ingredientes: <br>
+                  250 gr de charqui de vacuno <br>
+                  4 cucharadas de aceite <br>
+                  3 cebollas en pluma <br>
+                  1 cucharadita de Ají de Color  <br>
+                  1 cucharada de Orégano <br>
+                  ½  cucharadita de Comino <br>
+                  1 ½ litro agua hirviendo <br>
+                  3 potes de Caldo de Costilla <br>
+                  Agua hirviendo <br>
+                  3 papas partidas en seis o cuatro pedazos a lo largo <br>
+                  1 ají, sin semillas ni venas en cubos pequeños <br>
+                  Perejil <br>
+                  6 huevos <br>
+                  2 choclos <br><br>
+                  PRECIO: $5400
+                 </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </section>
+
+        <section id="bebestibles">
+          <h3 class="text-center">Bebestibles</h3>
+          <div class="container-fluid">
+            <div class="accordion accordion-flush" id="AcordeonBebestibles">
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button id="bnt" class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseJugo" aria-expanded="false" aria-controls="collapseJugo">
+                    Jugo Natural
+                  </button>
+                </h2>
+                <div id="collapseJugo" class="accordion-collapse collapse" data-bs-parent="#AcordeonBebestibles">
+                  <div class="accordion-body d-flex justify-content-evenly">
+                    <img src="imagenes/jugos.jpg" alt="jugos"> <br>
+                   <p>
+                    Naranja <br>
+                    Platano <br>
+                    Arandanos <br>
+                    Chirimoya <br>
+                    Frambuesa <br>
+                    Frutilla <br>
+                    Mango <br>
+                    (Se puede mezclar +$500) <br><br>
+                    PRECIO: $3200
+                   </p>
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button id="bnt" class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseCerveza" aria-expanded="false" aria-controls="collapseCerveza">
+                    Cervezas
+                  </button>
+                </h2>
+                <div id="collapseCerveza" class="accordion-collapse collapse" data-bs-parent="#AcordeonBebestibles">
+                  <div class="accordion-body d-flex justify-content-evenly">
+                    <img src="imagenes/cervezas.jpg" alt="cervezas"> <br>
+                    <p>
+                      Kross Maiboch: $2300 <br>
+                      Kross Hoppy Ale: $1450 <br>
+                      Kross Amber Ale: $1650 <br>
+                      Royal Guard: $ 1550<br>
+                      Stella Artois: $1400 <br>
+                      Kuntsmann Torobayo: $2100 <br><br>
+                      Austral Calafate: $1950 <br>
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button id="bnt" class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseLicores" aria-expanded="false" aria-controls="collapseLicores">
+                    Licores
+                  </button>
+                </h2>
+                <div id="collapseLicores" class="accordion-collapse collapse" data-bs-parent="#AcordeonBebestibles">
+                  <div class="accordion-body d-flex justify-content-evenly">
+                    <img src="imagenes/licores.jpg" alt="licores"> <br>
+                   <p>
+                    ballantines: $ <br>
+                    johnnie walker: $ <br>
+                    chivas regal: $ <br>
+                    Ron Bacardi: $ <br>
+                    Tequila Jose Cuervo: $ <br>
+                    Gin Tanqueray: $
+                   </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </section>
+
+        <section id="postres">
+          <h3 class="text-center">Postres</h3>
+          <div class="container-fluid">
+            <div class="accordion accordion-flush" id="AcordeonPostres">
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button id="bnt" class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseArroz" aria-expanded="false" aria-controls="collapseArroz">
+                    Arroz con leche
+                  </button>
+                </h2>
+                <div id="collapseArroz" class="accordion-collapse collapse" data-bs-parent="#AcordeonPostres">
+                  <div class="accordion-body d-flex justify-content-evenly">
+                    <img src="imagenes/arrozconleche.jpg" alt="aconleche"> <br>
+                   <p>
+                    Ingredientes: <br>
+                    1 taza de arroz <br>
+                    2 1/2 tazas de leche <br>
+                    1/3 taza de azúcar <br>
+                    1/2 ramita de Canela Entera Gourmet <br>
+                    1 cda de Canela Molida Gourmet <br>
+                    1/2 cda de Esencia de Vainilla Gourmet <br><br>
+                    PRECIO: $3200
+                   </p>
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button id="bnt" sid="bnt"class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapsePicarones" aria-expanded="false" aria-controls="collapsePicarones">
+                    Picarones
+                  </button>
+                </h2>
+                <div id="collapsePicarones" class="accordion-collapse collapse" data-bs-parent="#AcordeonPostres">
+                  <div class="accordion-body d-flex justify-content-evenly">
+                    <img src="imagenes/PICARONES.jpg" alt="picarones"> <br>
+                   <p>
+                    Ingredientes: <br>
+                    1 taza de zapallo <br>
+                    2 tazas de harina <br>
+                    1  cucharadas de Canela Molida Gourmet <br>
+                    2 cucharadas de azúcar <br>
+                    5 gr de levadura instantánea <br>
+                    1/2 taza de leche tibia <br>
+                    Aceite para freír <br>
+                    1 cuchara de mezcla de Canela Molida Gourmet y Azúcar rubia <br>
+                    Salsa de chancaca <br>
+                    1 pan de chancaca <br>
+                    2 tazas de agua <br>
+                    Un pedazo de cascara de naranjas <br>
+                    Una rama de Canela <br><br>
+                    PRECIO $3000
+                   </p>
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button id="bnt" class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseKuchen" aria-expanded="false" aria-controls="collapseKuchen">
+                    Kuchen frutos rojos
+                  </button>
+                </h2>
+                <div id="collapseKuchen" class="accordion-collapse collapse" data-bs-parent="#AcordeonPostres">
+                  <div class="accordion-body d-flex justify-content-evenly">
+                    <img src="imagenes/kuchen.jpg" alt="kuchen"> <br>
+                   <p>
+                    Ingredientes: <br>
+                    2 tz de harina sin polvos de hornear <br>
+                    ½ tz de azúcar flor <br>
+                    130 gr de mantequilla (con o sin sal) <br>
+                    1 huevo <br>
+                    100 gr de Maicena <br>
+                    1 lt de leche entera <br>
+                    220 gr de azúcar <br>
+                    2 cdtas de Esencia de Vainilla Gourmet <br>
+                    1 cdta de jugo de limón <br>
+                    200 gr de frambuesas <br><br>
+                    PRECIO: $4600
+                   </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <div id="separacion">
+          <p>━━━━━━ ◦ ❖ ◦ ━━━━━━></p>
+        </div>
+
+
+        <section id="nuesta-historia">
+            <div class="container-fluid">
+
+              <div class="container-fluid d-flex justify-content-between align-items-center">
+                <h1>Nuestra Historia</h1>
+                <img src="imagenes/foto1.jpg" class="rounded mx-auto d-block img-fluid w-50" alt="hist">
+              </div>
+    
+              <br><br><br>
+              <p>
+                Fundado hace 50 años con la simple pero poderosa misión de derrotar el apetito más feroz, este restaurante se ha convertido en un verdadero baluarte del buen sándwich. <br>
+                Desde sus humildes comienzos, utilizando recetas transmitidas de generación en generación, "El Aniquilador del Hambre" rápidamente se ganó el corazón  de sus clientes. <br> 
+                La frescura de sus ingredientes, la generosidad de sus porciones y, sobre todo, el sabor inconfundible de sus combinaciones, hicieron que cada visita se convirtiera en una experiencia memorable. <br><br>
+                ¡Cada bocado en "El Aniquilador del Hambre" es una explosión de sabor que cumple su promesa de aniquilar cualquier vestigio de hambre! <br><br>
+                Cincuenta años después, "El Aniquilador del Hambre" sigue siendo un punto de encuentro para familias, amigos y todo aquel que busca un sándwich excepcional. Su legado perdura, transmitiendo de generación en generación el secreto de un sabor que ha resistido el paso del tiempo y que continúa conquistando estómagos, uno a la vez. <br> 
+                ¡Aquí celebramos 50 años de aniquilar el hambre con cada delicioso bocado!
+              </p>
+            </div>
+            <br><br>
+            
+            <h3 class="text-center">Algunos Testimonios</h3> <br><br>
+            <div class="d-flex justify-content-between">
+              <div class="card" style="width: 18rem;">
+                <img src="imagenes/testimonio1.jpg" class="card-img-top" alt="testi1">
+                <div class="card-body">
+                  <p class="card-text">
+                    <p class="text-center">Juan Perez Jackson</p> 
+                    "Me lo habian recomendado mucho mis amigos, nunca me habia dado el tiempo de venir, lamento mucho no haberlo hecho antes sus sandwiches 
+                    y cervezas son super ricos ademas sale muy barato si vienes con mas amigos a hacer la previa"
+                  </p>
+                </div>
+              </div>
+
+              <div class="card" style="width: 18rem;">
+                <img src="imagenes/testimonio2.jpg" class="card-img-top" alt="testi2">
+                <div class="card-body">
+                  <p class="card-text">
+                    <p class="text-center">Rosario Rosas Rojas</p>
+                    "Siempre que tenia que a almorzar en el trabajo preferia pedir comida, hasta que llegué a este restaurant y me cambio la vida. <br>
+                    Por el mismo precio puedo comer mucho mas y mucho mas rico, ademas sus jugos naturales son exquisitos y lo mejor es que lo hacen con fruta natural en el momento"
+                  </p>
+                </div>
+              </div>
+
+              <div class="card" style="width: 18rem;">
+                <img src="imagenes/testimonio3.jpg" class="card-img-top" alt="testi3">
+                <div class="card-body">
+                  <p class="card-text">
+                    <p class="text-center">Elba Zurita del Cerro</p>
+                    "Desde que era pequeña siempre venimos acá por cumpleaños, bautizos, licenciaturas y cualquier motivo para venir en familia en verdad. <br>
+                    Siempre nos han atentdido de diez, la comida muy rica, con ese ssabor a hogar que te hace volver a tu infancia"
+                  </p>
+                </div>
+              </div>
+
+            </div>
+        </section> <br><br><br>
+
+        <div id="separacion">
+          <p>━━━━━━ ◦ ❖ ◦ ━━━━━━></p>
+        </div>
+
+        <section id="sucursales">
+          <h2 class="text-center">Nuestras Sucursales</h2> 
+          <p>━━━━━━ ◦ ❖ ◦ ━━━━━━></p>
+          <div class="d-flex justify-content-between">
+            <img src="imagenes/sucursalpucon1.jpg" class="img-fluid" alt="sucpuc1">
+            <h3>Sucursal Pucon</h3>
+            <img src="imagenes/sucursalpucon2.jpg" class="img-fluid" alt="sucpuc2">
+          </div>
+
+          <div">
+              <p class="text-center">
+                Direccion: Av. Bernardo O'Higgins 123 <br>
+                Telefono: +56 9 12345678 <br>
+                Correo: aniquiladorrestaurant@mail.com
+              </p>
+          </div>
+          <br><br><br>
+          <div class="d-flex justify-content-between">
+            <img src="imagenes/sucursaltemuco1.jpg" class="img-fluid" alt="suctem1">
+            <h3>Sucursal Temuco</h3>
+            <img src="imagenes/sucursaltemuco2.jpg" class="img-fluid" alt="suctem2">  
+          </div>
+
+          <div>
+            <p class="text-center">
+              Direccion: Av. Arauco 321 <br>
+              Telefono: +56 9 87654321 <br>
+              Correo: aniquiladorrestaurant@mail.com
+            </p>
+          </div>
+          <br><br><br>
+          <div class="d-flex justify-content-between">
+            <img src="imagenes/sucursalvaldivia1.jpg" class="img-fluid" alt="sucval1">
+            <h3>Sucursal Valdivia</h3>
+            <img src="imagenes/sucursalvaldivia2.jpg" class="img-fluid" alt="sucval2">
+          </div>
+
+          <div>
+            <p class="text-center">
+              Direccion: Av. Ramon Picarte 2345 <br>
+              Telefono: +56 9 43267851<br>
+              Correo: aniquiladorrestaurant@mail.com
+            </p>
+          </div>
+        </section>
+
+        <div id="separacion">
+          <p>━━━━━━ ◦ ❖ ◦ ━━━━━━></p>
+        </div>
+
+        <section id="formulario-contacto">
+          <h1>Formulario</h1>
+          <p>Si tiene alguna duda o queja rellene este formulario</p>
+          <form action="/enviar" method="post">
+              <label for="nombre">Nombre:</label>
+              <input type="text" id="nombre" name="nombre" required>
+              <label for="correo">Correo:</label>
+              <input type="email" id="correo" name="correo" required>
+              <label for="telefono">Teléfono:</label>
+              <input type="tel" id="telefono" name="telefono" required>
+              <label for="tipo">Tipo:</label>
+              <select id="tipo" name="tipo" required>
+                  <option value="">Seleccione una opción</option>
+                  <option value="consulta">Consulta</option>
+                  <option value="queja">Queja</option>
+              </select>
+              <label for="mensaje">Mensaje:</label>
+              <textarea id="mensaje" name="mensaje" required></textarea>
+              <button type="submit">Enviar</button>
+            </form>
+        </section>
+
+       
+    </main>
+
+    <footer id="contacto">
+      <p>Nuestras Redes Sociales</p>
+      <div class="redes-sociales">
+        <a href="https://instagram.com" target="_blank"> <img src="imagenes/Instagram.png" alt="instagram"></a>
+        <a href="https://facebook.com" target="_blank"> <img src="imagenes/Facebook.png" alt="Facebook"></a>
+        <a href="https://X.com" target="_blank"> <img src="imagenes/X.jpg" alt="X"></a>
+        <a href="https://tiktok.com/.com" target="_blank"> <img src="imagenes/tiktok.png" alt="tiktok"></a>
+      </div>
+      <div class="text-center p-1">  
+                 © 2025 Copyright:
+            <p>Agustin Fuentealba 💻</p>
+        </div>
+    </footer>
+</body>
+</html>
